@@ -1,9 +1,29 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg"><img src="assets/readme/hero-light.svg" width="100%" alt="WardYou — локальный сканер безопасности"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/features-dark.svg"><img src="assets/readme/features-light.svg" width="100%" alt="Возможности WardYou"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/stack-dark.svg"><img src="assets/readme/stack-light.svg" width="100%" alt="Архитектура WardYou"></picture>
+
+[Автор](https://github.com/lilium-png) · [AncorOS](https://github.com/lilium-png/AncorOS) · [Профиль](https://github.com/lilium-png)
+
+</div>
+
 # WardYou
 
 Полностью локальный оффлайн-сканер безопасности и аудитор системы для Windows.
 Ни один модуль не выполняет сетевых запросов: нет облачных API, телеметрии,
 обновлений по сети и внешних серверов. Flutter отвечает только за интерфейс,
 вся файловая логика, хеширование, эвристика, аудит и шифрование живут в Rust.
+
+## Возможности
+
+- **Сканирование** — SHA-256, энтропия Шеннона, локальные подписи и текстовые маркеры.
+- **Аудит системы** — процессы и автозагрузка Windows в режиме только чтения.
+- **Карантин** — AES-256-GCM, манифест и восстановление с проверкой хеша.
+- **Локальные правила** — одобрение файлов, ложные детекты и разрешения по пути.
+- **Ноль сети** — никаких облачных API, телеметрии и внешних серверов.
 
 ## Структура проекта
 
