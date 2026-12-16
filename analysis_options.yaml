@@ -1,0 +1,23 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "lib/src/api.dart"
+    - "lib/src/models.dart"
+    - "lib/src/frb_generated.dart"
+    - "lib/src/frb_generated.io.dart"
+    - "lib/src/frb_generated.web.dart"
+    - "rust/**"
+    - build/**
+    - windows/**
+    - rust_builder/cargokit/**
+  errors:
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_final_locals: false
+    always_declare_return_types: true
+    avoid_empty_else: true
+    sort_child_properties_last: true

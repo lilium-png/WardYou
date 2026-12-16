@@ -1,0 +1,14 @@
+# flutter_rust_bridge_codegen generate
+# Run after any change under rust/src/ (or use `generate --watch`).
+base_dir: .
+rust_input: crate::api
+rust_root: rust
+rust_output: rust/src/frb_generated.rs
+# dart_output is a DIRECTORY; codegen writes api.dart / models.dart /
+# frb_generated.dart into it.
+dart_output: lib/src
+c_output: rust/src/bridge.h
+dart_entrypoint_class_name: WardyouCore
+dart_format_line_length: 100
+type_64bit_int: true
+build_runner: false
